@@ -12,4 +12,6 @@ Check out costs and future expected revenue here:  https://docs.google.com/sprea
 
 We will use the Blue Wallet app to make outbound transactions.  All transactions require 3/5 approval.
 
+How do I check status of the minors: https://www.f2pool.com/mining-user/4140427d793182dea2b9f78c6d7e88eb
+
 
